@@ -1,0 +1,22 @@
+/* Estilos generales */
+body {
+    font-family: 'Segoe UI', system-ui;
+    padding-top: 60px;
+}
+
+/* Cards de proyectos */
+.project-card {
+    transition: transform 0.3s;
+    margin-bottom: 20px;
+}
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .navbar-brand {
+        font-size: 1rem;
+    }
+}
