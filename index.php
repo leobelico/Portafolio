@@ -6,7 +6,7 @@
     <title>Leonardo Mendoza - Ingeniero en Sistemas Inteligentes</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
-    <style>
+   <style>
         :root {
             --matrix-green: #00ff41;
             --dark-bg: #0d0208;
@@ -62,7 +62,7 @@
             width: 100%;
         }
         
-        /* Hero Section */
+        /* Hero Section - Ajustes para el botón */
         .hero {
             background: linear-gradient(to bottom, var(--dark-bg), var(--darker-bg));
             padding: 80px 0;
@@ -84,6 +84,12 @@
             background-size: 20px 20px;
             z-index: 0;
             opacity: 0.3;
+        }
+        
+        /* Asegurar que el contenido esté por encima del pseudo-elemento */
+        .hero .container {
+            position: relative;
+            z-index: 2;
         }
         
         .profile-img {
@@ -260,6 +266,8 @@
             border: 1px solid var(--matrix-green);
             border-radius: 0;
             transition: all 0.3s;
+            position: relative; /* Añadido para asegurar que z-index funcione */
+            z-index: 5; /* Añadido para estar por encima del pseudo-elemento */
         }
         
         .btn-matrix:hover {
@@ -329,8 +337,7 @@
     </style>
 </head>
 <body>
-    <!-- Navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+   <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
         <div class="container">
             <a class="navbar-brand glitch" href="#">Leonardo_Mendoza</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
@@ -361,7 +368,7 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
+      <!-- Hero Section -->
     <section id="inicio" class="hero">
         <div class="container">
             <img src="https://placehold.co/300x300/0d0208/00ff41?text=LM" alt="Leonardo Mendoza" class="profile-img">
@@ -371,13 +378,11 @@
             </div>
             <p class="lead mb-4">Especialista en desarrollo backend, ciberseguridad y soluciones IT integrales</p>
             <div class="d-flex flex-wrap gap-3 justify-content-center mt-4">
-                <a href="#proyectos" class="btn btn-matrix">Ver Proyectos</a>
-                <a href="#contacto" class="btn btn-matrix">Contactar</a>
-                <a href="#" class="btn btn-matrix">Descargar CV</a>
+                <!-- Botón de descarga de CV corregido -->
+                <a href="/cv/CV-LeonardoMendoza.pdf" id="downloadCv" class="btn btn-matrix" download="CV-LeonardoMendoza.pdf">Descargar CV</a>
             </div>
         </div>
     </section>
-
     <!-- Proyectos Destacados -->
     <section id="proyectos" class="section">
         <div class="container">
@@ -396,12 +401,66 @@
                             </div>
                             <div class="d-flex justify-content-between align-items-center">
                                 <span class="badge bg-success">En producción</span>
-                                <a href="#" class="btn btn-sm btn-matrix">Ver detalles</a>
+                                <a href="https://parkinguaslp.site/loginPague.php" class="btn btn-sm btn-matrix">Ver detalles</a>
                             </div>
                         </div>
                     </div>
                 </div>
-                
+                               <!-- Proyecto 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card">
+                        <div class="card-body">
+                            <h5 class="card-title">Página de Noticias Global Media - Global Media</h5>
+                            <p class="card-text">Página web para la difusion de noticias, streams de radio, para San Luis Potosí, Vallarta, Zacatecas y León</p>
+                            <div class="mb-3">
+                                <span class="skill-badge">Ruby</span>
+                                <span class="skill-badge">JavaScript</span>
+                                <span class="skill-badge">PostgreSQL</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-success">Reparado</span>
+                                <a href="https://www.globalmedia.mx" class="btn btn-sm btn-matrix">Ver detalles</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                               <!-- Proyecto 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card">
+                        <div class="card-body">
+                            <h5 class="card-title">Koaltcyber</h5>
+                            <p class="card-text">Página web para la venta de paginas web, soporte y mantenimiento.</p>
+                            <div class="mb-3">
+                                <span class="skill-badge">React</span>
+                                <span class="skill-badge">Node.js</span>
+                                <span class="skill-badge">Seguridad</span>
+                                 <span class="skill-badge">TypeScript</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-success">En producción</span>
+                                <a href="https://koatlcyber.com" class="btn btn-sm btn-matrix">Ver detalles</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                               <!-- Proyecto 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="project-card">
+                        <div class="card-body">
+                            <h5 class="card-title">Sistema de Encuestas - Global Media</h5>
+                            <p class="card-text">Sistema de encuestas en línea para recopilar opiniones de clientes</p>
+                            <div class="mb-3">
+                                <span class="skill-badge">PHP</span>
+                                <span class="skill-badge">MySQL</span>
+                                <span class="skill-badge">Twilio</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="badge bg-success">En producción</span>
+                                <a href="https://encuestasatisfaccion.site/encuesta.php" class="btn btn-sm btn-matrix">Ver detalles</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
                 <!-- Proyecto 2 -->
                 <div class="col-md-6 col-lg-4">
                     <div class="project-card">
@@ -444,7 +503,7 @@
                 <div class="col-md-6 col-lg-4">
                     <div class="project-card">
                         <div class="card-body">
-                            <h5 class="card-title">Sistema de Tickets - Centro Telecom</h5>
+                            <h5 class="card-title">Sistema de Tickets - Global Media</h5>
                             <p class="card-text">Sistema de tickets que mejoró en 60% los tiempos de respuesta en soporte técnico.</p>
                             <div class="mb-3">
                                 <span class="skill-badge">PHP</span>
@@ -453,7 +512,7 @@
                             </div>
                             <div class="d-flex justify-content-between align-items-center">
                                 <span class="badge bg-success">En producción</span>
-                                <a href="#" class="btn btn-sm btn-matrix">Ver detalles</a>
+                                <a href="https://ticketsglobal.site/" class="btn btn-sm btn-matrix">Ver detalles</a>
                             </div>
                         </div>
                     </div>
@@ -472,7 +531,7 @@
                             </div>
                             <div class="d-flex justify-content-between align-items-center">
                                 <span class="badge bg-success">Completado</span>
-                                <a href="#" class="btn btn-sm btn-matrix">Ver detalles</a>
+                                <a href="https://lalonja.org/login.php" class="btn btn-sm btn-matrix">Ver detalles</a>
                             </div>
                         </div>
                     </div>
@@ -560,6 +619,9 @@
                         <span class="skill-badge">Ruby on Rails</span>
                         <span class="skill-badge">JavaScript</span>
                         <span class="skill-badge">MySQL</span>
+                        <span class="skill-badge">PostgreSQL</span>
+                        <span class="skill-badge">Node.js</span>
+                        <span class="skill-badge">TypeScript</span>
                         <span class="skill-badge">APIs REST</span>
                     </div>
                     
@@ -608,6 +670,7 @@
                         <h5 class="card-title">eJPTv2 (eLearnSecurity Junior Penetration Tester)</h5>
                         <p class="card-text">INE</p>
                         <span class="badge bg-primary">Pentesting</span>
+                        <a href="https://certs.ine.com/f10c6f38-8784-4b33-a72d-6032d570f150#acc.Ub8OVrnR" class="btn btn-sm btn-matrix">Ver detalles</a>
                     </div>
                 </div>
                 <div class="col-md-6 mb-4">
@@ -615,6 +678,7 @@
                         <h5 class="card-title">Google Cybersecurity Professional Certificate</h5>
                         <p class="card-text">Coursera</p>
                         <span class="badge bg-primary">Ciberseguridad</span>
+                        <a href="https://coursera.org/share/13d41133661404db4c89bcfb3415cc44" class="btn btn-sm btn-matrix">Ver detalles</a>
                     </div>
                 </div>
             </div>
@@ -634,9 +698,9 @@
                         <li class="mb-2"><i class="bi bi-geo-alt me-2"></i> San Luis Potosí, México</li>
                     </ul>
                     <div class="social-links mt-4">
-                        <a href="#"><i class="bi bi-linkedin"></i></a>
-                        <a href="#"><i class="bi bi-github"></i></a>
-                        <a href="#"><i class="bi bi-twitter"></i></a>
+                        <a href="https://www.linkedin.com/in/leonardo-de-jes%C3%BAs-mendoza-p%C3%A9rez-55545a2b5/"><i class="bi bi-linkedin"></i></a>
+                        <a href="https://github.com/leobelico"><i class="bi bi-github"></i></a>
+                        
                     </div>
                 </div>
                 <div class="col-md-6">
@@ -706,6 +770,24 @@
                 }, 100);
             });
         }
+  document.getElementById('downloadCv').addEventListener('click', function(e) {
+            // Si el enlace no funciona, podemos mostrar un mensaje
+            setTimeout(function() {
+                if (!document.querySelector('#cvAlert')) {
+                    const alert = document.createElement('div');
+                    alert.id = 'cvAlert';
+                    alert.className = 'alert alert-warning mt-3';
+                    alert.innerHTML = 'Si la descarga no inicia, <a href="#contacto">contáctame</a> para enviarte mi CV directamente.';
+                    document.querySelector('.hero .container').appendChild(alert);
+                    
+                    // Ocultar después de 5 segundos
+                    setTimeout(() => {
+                        alert.style.opacity = '0';
+                        setTimeout(() => alert.remove(), 1000);
+                    }, 5000);
+                }
+            }, 2000);
+        });
 
         // Iniciar cuando el documento esté listo
         document.addEventListener('DOMContentLoaded', function() {
